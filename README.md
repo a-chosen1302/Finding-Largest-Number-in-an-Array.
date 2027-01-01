@@ -11,7 +11,7 @@ void findMax(const vector<int>& nums) {
 			maxVal = nums[i];
 		}
 
-	}
+	} 
 	cout << maxVal << endl;
 
 }
