@@ -6,7 +6,7 @@ using namespace std;
  
 void findMax(const vector<int>& nums) {
 	int maxVal = nums[0];
-	for (size_t i = 1; i < nums.size(); ++i) {
+	for (size_t i = 1; i < nums.size(); ++i) { 
 		if (nums[i] > maxVal) {
 			maxVal = nums[i];
 		}
